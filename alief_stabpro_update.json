@@ -1,16 +1,16 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.43",
+ "version": "3.0.44",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.43 - catatan rilis (25 November 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nINCLINING TEST PROCEDURE - POSISI DENGAN NOMOR FRAME\n1. Tabel W1 .. Wn, kolom \"LCG (m / Fr)\": isi meter dari AP atau frame - Fr25, Fr25+0.300 (m), Fr25-300 (mm).\n   Tooltip sel menunjukkan nilainya dalam meter.\n2. \"Pendulum x from AP\": sama, dipisah koma, mis.  Fr6, Fr44+0.300\n3. Referensi frame disimpan di proyek: posisi ikut berubah bila tabel frame (halaman 2) diubah.\n4. Panduan: bab 100.",
+ "notes": "ALIEF_STABPRO 3.0.44 - catatan rilis (30 November 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nIMPORT MAXSURF - MODEL SAMA DENGAN MAXSURF MODELER\n1. Peran permukaan dibaca dari flag yang benar (use / visible / arah kulit). Sebelumnya lambung dengan\n   arah kulit terbalik dianggap \"internal structure\" dan deck dianggap lambung (model hanya deck).\n2. Permukaan yang disembunyikan di Maxsurf Modeler: layer \"Hidden in Maxsurf\", peran Ignore, tidak digambar.\n3. Lambung di-trim seperti di Maxsurf Modeler: trim edge (puncak bulwark, tangga forecastle) dibaca dari\n   .msd dan diperiksa dengan section Maxsurf; ujung tanpa bulwark (transom) mengikuti section Maxsurf.\n4. Bidang deck (Waterplane) dipotong pada kulit lambung.\n5. Tinggi D diambil dari main deck bila puncak section di midship adalah bulwark / forecastle.\n6. Laporan cek import: ruang di dalam bulwark yang dihitung Maxsurf sebagai daya apung dan section\n   Maxsurf yang tidak lengkap dicatat per station.\n7. Proyek yang di-import dengan versi lama: import ulang (Import Maxsurf...) atau ganti berkas .3dm-nya.\n8. Panduan: bab 101.",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.43.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.43.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.43.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.43.exe.004"
+   "ALIEF_STABPRO_Setup_3.0.44.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.44.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.44.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.44.exe.004"
   ],
-  "sha256": "049c7ff4a0900b9dffb258be1a285abc4a5e9b08b9603d8c5212d3cab1e7e860",
-  "size": 81705955
+  "sha256": "f54dc5522e960bf2d4b06f0aeb9f48d37bc86e428c54315f1f31f31ba5474f88",
+  "size": 81883919
  }
 }
