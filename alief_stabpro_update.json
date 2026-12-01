@@ -1,16 +1,16 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.45",
+ "version": "3.0.46",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.45 - catatan rilis (1 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nGAMBAR LAPORAN\n1. Desain dari Maxsurf dengan \"Drawings from the Maxsurf sections\" tidak dicentang: semua gambar laporan\n   (susunan tangki 3-D, tank capacity plan, lines plan, Bonjean, ilustrasi) dibuat dari model, bukan dari\n   section Maxsurf yang tidak lengkap - tidak ada lagi bentuk runcing dan takik \"V\" pada garis deck.\n2. Gambar 3-D tangki dan lambung transparan (semua kapal): tepi tangki tanpa gerigi, tanpa pola \"tangga\"\n   di sisi tangki, ujung tangki di linggi tanpa potongan kecil yang mengganggu.\n3. Bila gambar tetap dari section Maxsurf (dicentang): duri tanpa lebar pada section Maxsurf dibersihkan.\n4. Hasil hitungan tidak berubah.\n5. Panduan: bab 102.",
+ "notes": "ALIEF_STABPRO 3.0.46 - catatan rilis (2 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nBOTTOM DAMAGE SOLAS CHAPTER II-1 REG. 9.8 (si = 1)\n1. Halaman 13, Bottom damage booklet - Standard: \"SOLAS II-1 Reg. 9.8 - bottom damage, si = 1\"\n   untuk kapal penumpang (ruang Ro-Ro otomatis 0,20 m / 20 deg) dan kapal kargo.\n2. Extent kerusakan otomatis (Reg. 9.8.2): 1/3 L^(2/3) atau 14,5 m; B/6 atau 10 m (0,3 L dari FP) /\n   B/6 atau 5 m; B/20 (0,76 .. 2 m) dari garis lunas. Kotak digeser sepanjang dan melintang alas di\n   bagian tanpa double bottom; pilihan \"every position\" dan lesser extent Reg. 9.8.3.\n3. Tabel kriteria dan ringkasan memuat si attained, s_final (heel, GZmax, range), s_mom, bukaan dan\n   margin line.\n4. Tombol \"SOLAS Reg. 9.8: extents & cases of this ship...\" menunjukkan extent dan daftar damage case\n   sebelum menghitung.\n5. Laporan Word / Excel: dasar aturan, gambar extent pada kapal, tabel ruang di alas.\n6. Panduan: bab 103.",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.45.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.45.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.45.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.45.exe.004"
+   "ALIEF_STABPRO_Setup_3.0.46.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.46.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.46.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.46.exe.004"
   ],
-  "sha256": "616401617f5afbd7828c1ac1bd81d8ce6b890cf73ec3291b3df9128b44fa1324",
-  "size": 82110939
+  "sha256": "f53f00c9d30476482989a24fd819e2c8eed073b4d2ff164c8b9a882e54e25cd8",
+  "size": 82523643
  }
 }
