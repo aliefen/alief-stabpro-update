@@ -1,16 +1,16 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.44",
+ "version": "3.0.45",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.44 - catatan rilis (30 November 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nIMPORT MAXSURF - MODEL SAMA DENGAN MAXSURF MODELER\n1. Peran permukaan dibaca dari flag yang benar (use / visible / arah kulit). Sebelumnya lambung dengan\n   arah kulit terbalik dianggap \"internal structure\" dan deck dianggap lambung (model hanya deck).\n2. Permukaan yang disembunyikan di Maxsurf Modeler: layer \"Hidden in Maxsurf\", peran Ignore, tidak digambar.\n3. Lambung di-trim seperti di Maxsurf Modeler: trim edge (puncak bulwark, tangga forecastle) dibaca dari\n   .msd dan diperiksa dengan section Maxsurf; ujung tanpa bulwark (transom) mengikuti section Maxsurf.\n4. Bidang deck (Waterplane) dipotong pada kulit lambung.\n5. Tinggi D diambil dari main deck bila puncak section di midship adalah bulwark / forecastle.\n6. Laporan cek import: ruang di dalam bulwark yang dihitung Maxsurf sebagai daya apung dan section\n   Maxsurf yang tidak lengkap dicatat per station.\n7. Proyek yang di-import dengan versi lama: import ulang (Import Maxsurf...) atau ganti berkas .3dm-nya.\n8. Panduan: bab 101.",
+ "notes": "ALIEF_STABPRO 3.0.45 - catatan rilis (1 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nGAMBAR LAPORAN\n1. Desain dari Maxsurf dengan \"Drawings from the Maxsurf sections\" tidak dicentang: semua gambar laporan\n   (susunan tangki 3-D, tank capacity plan, lines plan, Bonjean, ilustrasi) dibuat dari model, bukan dari\n   section Maxsurf yang tidak lengkap - tidak ada lagi bentuk runcing dan takik \"V\" pada garis deck.\n2. Gambar 3-D tangki dan lambung transparan (semua kapal): tepi tangki tanpa gerigi, tanpa pola \"tangga\"\n   di sisi tangki, ujung tangki di linggi tanpa potongan kecil yang mengganggu.\n3. Bila gambar tetap dari section Maxsurf (dicentang): duri tanpa lebar pada section Maxsurf dibersihkan.\n4. Hasil hitungan tidak berubah.\n5. Panduan: bab 102.",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.44.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.44.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.44.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.44.exe.004"
+   "ALIEF_STABPRO_Setup_3.0.45.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.45.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.45.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.45.exe.004"
   ],
-  "sha256": "f54dc5522e960bf2d4b06f0aeb9f48d37bc86e428c54315f1f31f31ba5474f88",
-  "size": 81883919
+  "sha256": "616401617f5afbd7828c1ac1bd81d8ce6b890cf73ec3291b3df9128b44fa1324",
+  "size": 82110939
  }
 }
