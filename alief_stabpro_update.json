@@ -1,16 +1,16 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.46",
+ "version": "3.0.47",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.46 - catatan rilis (2 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nBOTTOM DAMAGE SOLAS CHAPTER II-1 REG. 9.8 (si = 1)\n1. Halaman 13, Bottom damage booklet - Standard: \"SOLAS II-1 Reg. 9.8 - bottom damage, si = 1\"\n   untuk kapal penumpang (ruang Ro-Ro otomatis 0,20 m / 20 deg) dan kapal kargo.\n2. Extent kerusakan otomatis (Reg. 9.8.2): 1/3 L^(2/3) atau 14,5 m; B/6 atau 10 m (0,3 L dari FP) /\n   B/6 atau 5 m; B/20 (0,76 .. 2 m) dari garis lunas. Kotak digeser sepanjang dan melintang alas di\n   bagian tanpa double bottom; pilihan \"every position\" dan lesser extent Reg. 9.8.3.\n3. Tabel kriteria dan ringkasan memuat si attained, s_final (heel, GZmax, range), s_mom, bukaan dan\n   margin line.\n4. Tombol \"SOLAS Reg. 9.8: extents & cases of this ship...\" menunjukkan extent dan daftar damage case\n   sebelum menghitung.\n5. Laporan Word / Excel: dasar aturan, gambar extent pada kapal, tabel ruang di alas.\n6. Panduan: bab 103.",
+ "notes": "ALIEF_STABPRO 3.0.47 - catatan rilis (13 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nFREEBOARD & TONNAGE - SISI MODEL DI ATAS GELADAK LAMBUNG TIMBUL\n1. Diperbaiki: \"No water plane at 0.85 D - check the hull model\" saat Calculate freeboard pada model\n   yang sisi lambungnya menerus sampai puncak bulwark / sisi bangunan atas (mis. section Maxsurf).\n   Program memakai puncak bulwark (6,5 m) sebagai depth walaupun D = 5,2 m sudah diisi.\n2. Bila sisi model di midship lebih tinggi dari moulded depth D (lebih dari 0,10 m), geladak lambung\n   timbul diambil di D (tab Dimensions; bila kosong, Depth di halaman Hull model): least depth,\n   d1 = 0,85 D, sheer dan tinggi haluan diukur ke geladak itu.\n3. Sheer otomatis pada keadaan itu = 0. Bila geladak mempunyai sheer, isi ordinatnya di tab Sheer.\n4. Tinggi haluan otomatis = geladak di D + forecastle yang diisi SAMPAI KE LINGGI HALUAN di tab\n   Superstructures & trunks. Bila geladak terbuka di FP lebih tinggi, isi \"Actual bow height\".\n5. Garis air model yang terbuka di ujung (transom tidak dimodelkan) ditutup untuk panjang L.\n6. Tonnage: pada keadaan yang sama volume lambung diambil di bawah D.\n7. Keterangan jingga di tab Comparison ILLC / PM 39 dan di laporan menyebut bila hal di atas dipakai.\n8. CLI: --separate loadline / towing / mooring / tonnage / freeboard memberi laporan yang benar.\n9. Model yang sisinya berakhir di geladak (contoh tug dan barge) tidak berubah hasilnya.\n10. Panduan: bab 104.",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.46.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.46.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.46.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.46.exe.004"
+   "ALIEF_STABPRO_Setup_3.0.47.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.47.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.47.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.47.exe.004"
   ],
-  "sha256": "f53f00c9d30476482989a24fd819e2c8eed073b4d2ff164c8b9a882e54e25cd8",
-  "size": 82523643
+  "sha256": "eb58f08ce8b9ba561fdc7abbd979eef13ae865d310272b202c39b491caa87376",
+  "size": 82678909
  }
 }
