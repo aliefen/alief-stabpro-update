@@ -1,16 +1,16 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.47",
+ "version": "3.0.48",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.47 - catatan rilis (13 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nFREEBOARD & TONNAGE - SISI MODEL DI ATAS GELADAK LAMBUNG TIMBUL\n1. Diperbaiki: \"No water plane at 0.85 D - check the hull model\" saat Calculate freeboard pada model\n   yang sisi lambungnya menerus sampai puncak bulwark / sisi bangunan atas (mis. section Maxsurf).\n   Program memakai puncak bulwark (6,5 m) sebagai depth walaupun D = 5,2 m sudah diisi.\n2. Bila sisi model di midship lebih tinggi dari moulded depth D (lebih dari 0,10 m), geladak lambung\n   timbul diambil di D (tab Dimensions; bila kosong, Depth di halaman Hull model): least depth,\n   d1 = 0,85 D, sheer dan tinggi haluan diukur ke geladak itu.\n3. Sheer otomatis pada keadaan itu = 0. Bila geladak mempunyai sheer, isi ordinatnya di tab Sheer.\n4. Tinggi haluan otomatis = geladak di D + forecastle yang diisi SAMPAI KE LINGGI HALUAN di tab\n   Superstructures & trunks. Bila geladak terbuka di FP lebih tinggi, isi \"Actual bow height\".\n5. Garis air model yang terbuka di ujung (transom tidak dimodelkan) ditutup untuk panjang L.\n6. Tonnage: pada keadaan yang sama volume lambung diambil di bawah D.\n7. Keterangan jingga di tab Comparison ILLC / PM 39 dan di laporan menyebut bila hal di atas dipakai.\n8. CLI: --separate loadline / towing / mooring / tonnage / freeboard memberi laporan yang benar.\n9. Model yang sisinya berakhir di geladak (contoh tug dan barge) tidak berubah hasilnya.\n10. Panduan: bab 104.",
+ "notes": "ALIEF_STABPRO 3.0.48 - catatan rilis (14 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. SCROLL MOUSE TIDAK MENGUBAH NILAI\n   Di semua halaman, tabel dan dialog: roda mouse di atas kolom angka atau drop-down tidak lagi\n   mengubah isinya - tabel / halaman yang tergulung. Ubah nilai dengan mengetik atau tombol panah.\n\n2. DAFTAR DAMAGE CASE YANG BISA DIEDIT (halaman 13, tab \"Damage case list (edit)\")\n   - \"Make the list from the rule\": semua case manual + side/bottom otomatis + tangki di dalam\n     kompartemen.\n   - Hilangkan centang \"Calc.\" untuk case yang tidak dihitung.\n   - \"Flooded spaces...\" (atau klik ganda): centang tangki / kompartemen yang dibanjiri, dengan plan.\n   - \"Split into single spaces\": setiap ruang menjadi case sendiri (lesser extent).\n   - \"Add case\" / \"Remove\".\n   - Centang \"Calculate this list\" supaya daftar ini yang dihitung.\n   - Kolom Status (from the rule / EDITED / ADDED / UNKNOWN SPACE) dan Last result (PASS / FAIL).\n   - Tab Results: \"Edit this case in the damage case list...\" membuka case yang FAIL untuk diedit.\n   - Membuat daftar ulang: \"Keep my changes\" atau \"Replace all\".\n   - Laporan menyebut bahwa daftar yang ditinjau perancang dipakai.\n\n3. EXTENT DAN CENTANG OTOMATIS SESUAI RULE\n   - Kolom Side length / penetration, Bottom length / half breadth / height dan Double bottom\n     height menampilkan nilai rule untuk kapal ini (bukan 0). Nilai yang diubah manual tampil biru;\n     tombol \"Rule values\" mengembalikan ke rule.\n   - Memilih Standard mengatur: Side damage cases, Bottom damage cases, standar bottom, Side damage\n     extent, Reg. 9.8 options, double bottom otomatis.\n   - Project lama tidak berubah sampai standar dipilih ulang.\n\n4. Panduan: bab 105.",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.47.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.47.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.47.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.47.exe.004"
+   "ALIEF_STABPRO_Setup_3.0.48.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.48.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.48.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.48.exe.004"
   ],
-  "sha256": "eb58f08ce8b9ba561fdc7abbd979eef13ae865d310272b202c39b491caa87376",
-  "size": 82678909
+  "sha256": "c6dd3c005d8bb7a38db6f7c96f9e57413813512257257b267aa7992317e71554",
+  "size": 83092769
  }
 }
