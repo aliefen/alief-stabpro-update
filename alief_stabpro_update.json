@@ -1,16 +1,16 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.48",
+ "version": "3.0.49",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.48 - catatan rilis (14 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. SCROLL MOUSE TIDAK MENGUBAH NILAI\n   Di semua halaman, tabel dan dialog: roda mouse di atas kolom angka atau drop-down tidak lagi\n   mengubah isinya - tabel / halaman yang tergulung. Ubah nilai dengan mengetik atau tombol panah.\n\n2. DAFTAR DAMAGE CASE YANG BISA DIEDIT (halaman 13, tab \"Damage case list (edit)\")\n   - \"Make the list from the rule\": semua case manual + side/bottom otomatis + tangki di dalam\n     kompartemen.\n   - Hilangkan centang \"Calc.\" untuk case yang tidak dihitung.\n   - \"Flooded spaces...\" (atau klik ganda): centang tangki / kompartemen yang dibanjiri, dengan plan.\n   - \"Split into single spaces\": setiap ruang menjadi case sendiri (lesser extent).\n   - \"Add case\" / \"Remove\".\n   - Centang \"Calculate this list\" supaya daftar ini yang dihitung.\n   - Kolom Status (from the rule / EDITED / ADDED / UNKNOWN SPACE) dan Last result (PASS / FAIL).\n   - Tab Results: \"Edit this case in the damage case list...\" membuka case yang FAIL untuk diedit.\n   - Membuat daftar ulang: \"Keep my changes\" atau \"Replace all\".\n   - Laporan menyebut bahwa daftar yang ditinjau perancang dipakai.\n\n3. EXTENT DAN CENTANG OTOMATIS SESUAI RULE\n   - Kolom Side length / penetration, Bottom length / half breadth / height dan Double bottom\n     height menampilkan nilai rule untuk kapal ini (bukan 0). Nilai yang diubah manual tampil biru;\n     tombol \"Rule values\" mengembalikan ke rule.\n   - Memilih Standard mengatur: Side damage cases, Bottom damage cases, standar bottom, Side damage\n     extent, Reg. 9.8 options, double bottom otomatis.\n   - Project lama tidak berubah sampai standar dipilih ulang.\n\n4. Panduan: bab 105.",
+ "notes": "ALIEF_STABPRO 3.0.49 - catatan rilis (15 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nFAILS & REMEDIES (tombol toolbar \"Fails & remedies\" atau F9)\n1. Daftar SEMUA kriteria yang FAIL dari hasil yang sudah dihitung:\n   intact setiap loading condition (termasuk green water), damage side dan bottom,\n   probabilistik (A >= R, indeks parsial), kekuatan memanjang (SWBM / SWSF), freeboard,\n   lifting, buoy, towing, mooring.\n   Kolom: hitungan, kondisi, case, kode, kriteria, disyaratkan, dicapai, kekurangan (%).\n2. Setelah setiap hitungan dengan FAIL: jumlahnya merah di tombol toolbar dan baris status,\n   dan daftar terbuka otomatis (bisa dimatikan).\n3. Pilih satu baris -> \"What to do\": langkah perbaikan sesuai jenis kriteria, dengan angka\n   kondisi itu (GM kurang berapa, kenaikan KG akibat free surface + tangki slack terbesar,\n   sudut downflooding, windage, posisi kelebihan momen, dll.).\n4. Tombol perhitungan koreksi:\n   - Maximum KG: KG maksimum kondisi agar semua kriteria lulus -> KG harus turun berapa m\n     dan momennya (t.m).\n   - Corrected condition: ballast: tangki ballast di bawah G dipilih satu per satu (yang\n     paling membantu), berhenti bila lulus atau bila ballast tidak membantu lagi.\n   - Corrected condition: cargo: berat maksimum dan VCG maksimum item kargo.\n   - Damage: Maximum KG for this case; Open in the damage case list.\n   - Probabilistik: Automatic adjustment (A >= R).\n5. Tombol hijau \"Add ...\" (kondisi terkoreksi ditambahkan sebagai kondisi baru) atau\n   \"Replace the original ...\" (mengganti kondisi asli setelah konfirmasi). Kondisi langsung\n   dihitung dan daftar FAIL diperbarui.\n6. \"Export list to Excel...\" -> <project>_FAILS.xlsx (A4 landscape) dengan langkah perbaikan.\n7. Panduan: bab 106.",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.48.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.48.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.48.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.48.exe.004"
+   "ALIEF_STABPRO_Setup_3.0.49.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.49.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.49.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.49.exe.004"
   ],
-  "sha256": "c6dd3c005d8bb7a38db6f7c96f9e57413813512257257b267aa7992317e71554",
-  "size": 83092769
+  "sha256": "2c7c4d2f55c06699ef97a7cee04723d6ec761460988d1c58236662575cb799c2",
+  "size": 83376879
  }
 }
