@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.51",
+ "version": "3.0.52",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.51 - catatan rilis (18 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nPerbaikan sesuai LIST_STAB_PRO (poin 1, 2, 5, 8):\n\n1. Inclining test - grafik setiap pendulum / U-tube:\n   - Calculation result -> pilihan \"Graph\": All pendulums (mean) atau setiap pendulum\n     dengan garis least squares dan GM-nya sendiri.\n   - Laporan Excel dan Word: satu grafik untuk setiap pendulum setelah grafik rata-rata.\n\n2. Nilai melintang bertanda - istilah P / S / CL dihilangkan:\n   minus (-) = ke port, plus (+) = ke starboard, 0 = di centre line.\n   - Beban inclining W1, W2 ... (kolom \"TCG m at start\"), Weight deducted / to be added /\n     relocated, daftar berat draft survey, bacaan pendulum (Table 1: Reading +/- dan\n     Difference per pendulum).\n   - Shift distance selalu positif (juga untuk beban di port).\n   - Paste dari daftar galangan yang masih ada kolom P/S: otomatis menjadi tanda TCG.\n\n5. Regulation hierarchy: \"Oil barge (manned)\" - 2008 IS Code Part A 2.2 + 2.3 +\n   MARPOL Reg.27 free surface (BKI / IACS member class rules). Freeboard: tipe kapal\n   \"Tank barge / oil barge (manned)\".\n\n8. Longitudinal strength - distribusi lightweight otomatis dari model kapal:\n   tombol \"Automatic from the hull model\" (halaman 11 -> 2 Lightweight distribution):\n   faktor bentuk dari penampang model + tipe frame otomatis (sekat kedap dari kompartemen /\n   tangki, engine room, pump room, deckhouse). Hasil langsung tampil; tinggal disesuaikan.\n   Tombol \"Preview distribution\" menampilkan distribusi tanpa menghitung load case.\n\nPanduan: bab 108.\nPengujian: regresi 7 contoh 0 perbedaan; hasil inclining contoh Tug identik.\n\nBerikutnya: 3.0.52 (prosedur inclining beban solid vs water ballast dengan ilustrasi;\nlaporan towing & bollard pull) dan 3.0.53 (tata letak damage satu layar; tampilan modern).",
+ "notes": "ALIEF_STABPRO 3.0.52 - catatan rilis (18 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nPerbaikan sesuai LIST_STAB_PRO (poin 3 dan 7):\n\n3. Inclining Test Procedure - beban solid (concrete) dan water ballast dipisahkan:\n   - Laporan hanya memuat persyaratan metode yang dipilih (dialog \"Inclining test\n     procedure\" -> Method). Perbandingan dua metode tidak dicetak lagi.\n   - Setiap persyaratan dicetak sebagai kartu: isi aturan + referensi + gambar\n     ilustrasi realistis (tampilan 3D / potongan kapal).\n   - Solid weights: R1..R10 (kondisi kapal, tangki, mooring, penimbangan beban dengan\n     load cell, posisi beban di deck, pendulum dan U-tube, kondisi awal, pembacaan draft,\n     pemindahan beban + plot, cuaca).\n   - Ballast water: G1..G9 (persyaratan umum) + B0..B10 (IS Code Annex 1 2.3.4:\n     persetujuan, tangki wall-sided, tangki berhadapan, hydrometer, pompa & selang,\n     blank flange, sounding, titik berat air saat oleng, tabel sounding & oleng awal,\n     flowmeter, waktu transfer).\n\n7. Laporan Towing & Bollard Pull:\n   - Aturan kelas dan internasional ditambahkan: BKI Rules for Hull Sec.27 Tugs,\n     IACS UR A2 / Rec.10, MSC.1/Circ.1175/Rev.1, A.765(18), SOLAS II-1/3-4 +\n     MSC.1/Circ.1255, 2008 IS Code Part B 2.8 (MSC.415(97)), kode uji bollard pull\n     BV NR467 Pt E Ch1 App1 (anggota IACS).\n   - Bab baru \"Towing procedure\": persiapan & towage approval, tug, penyambungan\n     perlengkapan, penundaan di laut, keadaan darurat - setiap langkah dengan gambar.\n   - Bab baru \"Bollard pull test of the tug\": lokasi uji, cuaca & arus, rating mesin,\n     load cell, pencatatan, nilai bersertifikat (rata-rata 5 menit), syarat penerimaan\n     dan formulir pencatatan.\n   - Ilustrasi realistis dengan nilai perhitungan: penundaan di laut, perlengkapan di\n     haluan tongkang, perlengkapan darurat, uji bollard pull, stabilitas tug.\n\nPanduan: bab 109.\nPengujian: regresi 7 contoh 0 perbedaan.\n\nBerikutnya: 3.0.53 (tata letak damage deterministik satu layar + isian otomatis;\ntampilan tombol / tab yang lebih modern dan berwarna).",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.51.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.51.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.51.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.51.exe.004",
-   "ALIEF_STABPRO_Setup_3.0.51.exe.005"
+   "ALIEF_STABPRO_Setup_3.0.52.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.52.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.52.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.52.exe.004",
+   "ALIEF_STABPRO_Setup_3.0.52.exe.005"
   ],
-  "sha256": "f3ac2573bbc4eb8415376c10b7866fb719b874f04fea729a2b99a91ff749674e",
-  "size": 84099345
+  "sha256": "32af6339fa56141b1b774dbd70bb681c051e23c56ad6540fcc02a1788228d46a",
+  "size": 84554119
  }
 }
