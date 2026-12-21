@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.62",
+ "version": "3.0.63",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.62 - catatan rilis (21 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nHalaman 12 > Inclining test, cara ballast transfer\n\n1. Sounding BEFORE terisi otomatis\n   - Kolom \"From tank sounding BEFORE\" dan \"To tank sounding BEFORE\" selalu tampil dan terisi\n     sendiri (abu-abu miring) dengan kondisi terakhir tangki itu: pembacaan sesudah shift terakhir\n     yang memakai tangki tersebut, atau sounding step 0 untuk shift pertamanya.\n   - Nilai otomatis tidak disimpan sebagai isian. Mengetik angka di sel itu menggantinya (hitam);\n     mengosongkan sel mengembalikan nilai otomatis.\n   - Kotak centang \"Soundings BEFORE ...\" tidak diperlukan lagi.\n   - Proyek lama: nilai BEFORE yang sudah diketik tetap isian dan hasilnya tidak berubah. Untuk\n     menjadikannya otomatis: blok sel-selnya, tekan Delete.\n\n2. Yang dikurangkan sebagai ballast hanya tangki step 0\n   - \"Weights to be deducted\" (laporan dan tab Weight deducted) hanya memuat tangki inclining\n     yang memuat ballast weight pada awal tes (W1 ... W4) atau yang diisi di tab \"Tanks at the\n     start\" dengan sounding lebih dari 0.\n   - Tangki tujuan yang terbaca 0 sebelum shift pertamanya dianggap kosong pada awal tes dan\n     tidak lagi muncul; disebut dalam NOTE beserta beratnya.\n   - AKIBAT: GM tidak berubah. Lightship bertambah sebesar air yang tidak lagi dikurangkan, dan\n     LCG / VCG / TCG lightship bergeser sedikit.\n   - Bila tangki itu sebenarnya berisi air pada awal tes: masukkan di tab \"Tanks at the start\"\n     dengan sounding-nya, maka dikurangkan lagi.\n   - Isi tangki lain (tab Tank soundings), orang dan item lain tetap dikurangkan.\n\nPanduan: bab 119 (Gambar 398).",
+ "notes": "ALIEF_STABPRO 3.0.63 - catatan rilis (21 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nLaporan inclining test: hanya draft saat inclining test; gambar urutan shift lebih jelas\n\n1. Yang diperbaiki\n   - Laporan \"Inclining Test Calculation\" dan laporan \"Draft Mark Calculation\" (draft survey)\n     adalah dua laporan yang berbeda. Sebelumnya bab \"1 Summary of results\" laporan inclining\n     test ikut memuat blok \"Draft survey\" dan \"Draft survey - final weight and centre of\n     gravity\" yang berasal dari tab Draft survey.\n   - Sekarang kedua blok itu tidak tampil lagi di laporan inclining test (Word, PDF, Excel).\n     Gantinya satu blok \"Drafts at the inclining test\": T AP, T FP, T mid, trim dan\n     displacement dari pembacaan draft mark saat inclining test (form Inclining Test).\n   - Bab 2 laporan inclining test diberi judul \"Draft marks and drafts at the inclining test\".\n\n2. Draft mana masuk laporan mana\n   - Inclining Test Calculation : hanya draft yang diisi di form Inclining Test\n                                  (halaman 12 > Inclining test).\n   - Draft Mark Calculation     : hanya survey dari tab Draft survey (halaman 12 > Draft survey).\n                                  Laporan ini tidak berubah.\n\n3. Gambar \"Sequence of shifts\" lebih jelas dibaca\n   - Semua tulisan sekitar 1,5 kali lebih besar dan gambar disimpan lebih tajam.\n   - Potongan kapal digambar melalui tangki yang dipakai pada shift itu, dan hanya tangki\n     tersebut yang diberi nama (tebal, di atas geladak). Sebelumnya nama semua tangki depan\n     dan belakang bertumpuk di satu potongan (mis. \"NO. 3 C.O.T\" di atas \"NO. 2 C.O.T\").\n   - Kotak keterangan sekarang di bawah gambar potongan (tidak menutupi dasar kapal):\n     tangki asal -> tangki tujuan, w dan y, M dan sum M, pembacaan pendulum, tan phi.\n   - Di denah: tangki yang dipakai bergaris tebal, nama dan persen isi dalam satu baris,\n     panah tepat di baris tangki tersebut.\n   - Judul memuat nama beban: \"MOVE 1 - BALLAST TRANSFER W2\", \"W2 (back)\" saat kembali.\n   - Legend hanya memuat simbol yang dipakai.\n\n4. Yang tidak berubah\n   - Hasil hitungan (GM, KG, lightship) sama seperti 3.0.62; hanya isi laporan yang berubah.\n   - Project lama dibuka seperti biasa; cukup generate ulang laporan inclining test.\n\nPanduan: bab 120 (Gambar 399, 400).",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.62.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.62.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.62.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.62.exe.004",
-   "ALIEF_STABPRO_Setup_3.0.62.exe.005"
+   "ALIEF_STABPRO_Setup_3.0.63.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.63.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.63.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.63.exe.004",
+   "ALIEF_STABPRO_Setup_3.0.63.exe.005"
   ],
-  "sha256": "8a27f82d4a74007a7355b254de8c58e4f1fa62ce016f921c8a52195941ff223b",
-  "size": 89868781
+  "sha256": "b0b0cf09d5e55131a5a1255ea50576354dc145dbabb54d751df80f096f8ddc7f",
+  "size": 89989189
  }
 }
