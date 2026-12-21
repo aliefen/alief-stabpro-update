@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.61",
+ "version": "3.0.62",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.61 - catatan rilis (21 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nHalaman 12 > Inclining test, cara ballast transfer - pengisian dalam tiga langkah\n\n1. Tab baru \"Tanks at the start\" (step 0, satu layar penuh)\n   - Tabel tangki awal pindah ke tab sendiri, tulisan dan baris ukuran biasa.\n   - Kolom \"Ballast weight\" bisa diketik sendiri: W1, W2, W3, W4 (satu tangki untuk dua weight:\n     W1+W2), atau dikosongkan (otomatis).\n   - Tombol \"Standard names W1, W2 ...\": tangki di port W2, W4; tangki di starboard W1, W3.\n   - Otomatis (abu-abu): sisi tangki, berat air, filling %, weight yang dipakai, TCG.\n   - Tabel standar pergeseran pemberat ditampilkan di bawahnya.\n\n2. Urutan shift menurut tabel standar (empat weight)\n   - Tab \"Shifts & readings\" > tombol \"Standard sequence (rule table)\" mengisi delapan shift:\n     W2 ke SB, W4 ke SB, W1 ke PS, W3 ke PS, W2 kembali, W4 kembali, W1 kembali, W3 kembali.\n   - Tangki tujuan = tangki sisi seberang dengan nama yang sama ((P) <-> (S)).\n   - Kolom \"Weights at - / +\" di Table 1 sama dengan kolom PS / SB tabel standar.\n   - Tabel standar untuk enam weight belum tersedia sebagai tombol.\n\n3. Shifts dan Pendulum readings dalam satu layar\n   - Tab \"Shifts & readings\" memuat panel Check (tipis), Shifts in sequence, Pendulum readings\n     dan grafik live. Tulisan dan baris tabel diperbesar lagi (9 pt, 22 px).\n\n4. Kolom abu-abu \"(auto)\" tidak diisi - namanya diperjelas\n   - \"From tank water left t (auto)\" = air yang tersisa di tangki asal sesudah shift.\n   - \"To tank water now t (auto)\" = air di tangki tujuan sesudah shift.\n   - Sel yang dipilih sekarang biru muda dengan angka tetap terbaca (sebelumnya biru pekat).\n\n5. Grafik live seperti gambar di aturan\n   - Mendatar: heeling moment (port kiri, starboard kanan); tegak: tan(phi).\n\nRumus GM, momen dan hasil hitungan tidak berubah.\n\nPanduan: bab 118 (Gambar 396 - 397).",
+ "notes": "ALIEF_STABPRO 3.0.62 - catatan rilis (21 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nHalaman 12 > Inclining test, cara ballast transfer\n\n1. Sounding BEFORE terisi otomatis\n   - Kolom \"From tank sounding BEFORE\" dan \"To tank sounding BEFORE\" selalu tampil dan terisi\n     sendiri (abu-abu miring) dengan kondisi terakhir tangki itu: pembacaan sesudah shift terakhir\n     yang memakai tangki tersebut, atau sounding step 0 untuk shift pertamanya.\n   - Nilai otomatis tidak disimpan sebagai isian. Mengetik angka di sel itu menggantinya (hitam);\n     mengosongkan sel mengembalikan nilai otomatis.\n   - Kotak centang \"Soundings BEFORE ...\" tidak diperlukan lagi.\n   - Proyek lama: nilai BEFORE yang sudah diketik tetap isian dan hasilnya tidak berubah. Untuk\n     menjadikannya otomatis: blok sel-selnya, tekan Delete.\n\n2. Yang dikurangkan sebagai ballast hanya tangki step 0\n   - \"Weights to be deducted\" (laporan dan tab Weight deducted) hanya memuat tangki inclining\n     yang memuat ballast weight pada awal tes (W1 ... W4) atau yang diisi di tab \"Tanks at the\n     start\" dengan sounding lebih dari 0.\n   - Tangki tujuan yang terbaca 0 sebelum shift pertamanya dianggap kosong pada awal tes dan\n     tidak lagi muncul; disebut dalam NOTE beserta beratnya.\n   - AKIBAT: GM tidak berubah. Lightship bertambah sebesar air yang tidak lagi dikurangkan, dan\n     LCG / VCG / TCG lightship bergeser sedikit.\n   - Bila tangki itu sebenarnya berisi air pada awal tes: masukkan di tab \"Tanks at the start\"\n     dengan sounding-nya, maka dikurangkan lagi.\n   - Isi tangki lain (tab Tank soundings), orang dan item lain tetap dikurangkan.\n\nPanduan: bab 119 (Gambar 398).",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.61.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.61.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.61.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.61.exe.004",
-   "ALIEF_STABPRO_Setup_3.0.61.exe.005"
+   "ALIEF_STABPRO_Setup_3.0.62.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.62.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.62.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.62.exe.004",
+   "ALIEF_STABPRO_Setup_3.0.62.exe.005"
   ],
-  "sha256": "a39ed55e0b0245670df2d834dd69a69296c007487945c351b2d639eb7aebdea2",
-  "size": 89647640
+  "sha256": "8a27f82d4a74007a7355b254de8c58e4f1fa62ce016f921c8a52195941ff223b",
+  "size": 89868781
  }
 }
