@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.65",
+ "version": "3.0.66",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.65 - catatan rilis (22 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nLimiting down-flooding angle menurut displacement dan trim\n\n1. Di program\n   - Halaman 6 Limiting KG, tab baru \"Down-flooding angle\": tabel displacement x trim, tabel\n     rinci per trim (draft, sudut, bukaan yang menentukan) dan grafik.\n   - Trim mengikuti Hydrostatics, sama dengan KN dan Limiting KG. Displacement mengikuti\n     tabel Limiting KG (bawaannya sama dengan KN).\n   - Oleng dihitung sampai 180 derajat; sudut di atas 90 derajat tetap ditampilkan.\n     \"> 180\" = tidak ada bukaan yang mencapai air.\n   - Kolom Down-flooding angle di tabel Limiting KG tidak kosong lagi di atas 90 derajat.\n\n2. Di laporan\n   - Intact Stability Booklet (Word, PDF, Excel): bab baru sesudah Limiting KG berisi daftar\n     bukaan, tabel, grafik dan rincian per trim. Bisa dimatikan di halaman 17.\n\n3. Syarat\n   - Bukaan harus diisi di halaman 5 Regulations dengan jenis \"Downflooding point\". Tanpa\n     itu tabel kosong dan bab laporan tidak dicetak.\n\nHitungan Limiting KG dan kriteria tidak berubah.\nPanduan: bab 122 (Gambar 405, 406).",
+ "notes": "ALIEF_STABPRO 3.0.66 - catatan rilis (22 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nDamage stability MARPOL Annex I Reg. 28 sesuai aturan\n\n1. Range GZ sisa (Reg. 28.3.3)\n   - Range hanya berakhir pada bukaan yang tidak terlindung (Downflooding point). Bukaan yang\n     bisa ditutup kedap cuaca boleh terendam di dalam range, tetapi tetap harus di atas air\n     pada posisi akhir (Reg. 28.3.1).\n\n2. Letak kerusakan (Reg. 28.1), kapal sampai 150 m\n   - Kerusakan berada di antara dua sekat melintang; kamar mesin dikecualikan.\n   - Sekat yang jaraknya kurang dari panjang kerusakan: dua ruang bocor bersama (Reg. 28.2.4).\n   - Ditambahkan: kerusakan yang lebih kecil (ruang terluar saja) dan kerusakan dasar di luar\n     garis tengah.\n\n3. Fails & remedies dan halaman 13 memberi tahu bila Side extent masih \"Rule damage box\".\n\nCara memakai: halaman 13, tab Deterministic damage cases, centang \"Automatic from the\nstandard\", lalu tekan Calculate damage cases.\n\nStandar lain (PM 44, SOLAS) tidak berubah.\nPanduan: bab 123 (Gambar 407, 408).",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.65.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.65.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.65.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.65.exe.004",
-   "ALIEF_STABPRO_Setup_3.0.65.exe.005"
+   "ALIEF_STABPRO_Setup_3.0.66.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.66.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.66.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.66.exe.004",
+   "ALIEF_STABPRO_Setup_3.0.66.exe.005"
   ],
-  "sha256": "9a3f6356f4248bae0f04f368522a9e8b1fa184363359ec4b4d9398d945d5b9ee",
-  "size": 91239865
+  "sha256": "6ca8c5f757fe83d9e08fc3ef48fc308ce3372a4d35051785ca5f254e83374ba6",
+  "size": 91790147
  }
 }
