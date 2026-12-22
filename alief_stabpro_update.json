@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.64",
+ "version": "3.0.65",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.64 - catatan rilis (22 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. Inclining test: tangki kosong 0 %\n   - Kotak centang baru \"Sounding 0 = tank empty (0 t, 0 %)\" di tab Shifts & readings.\n     Hanya berlaku untuk inclining test dan disimpan di project. Awalnya tidak dicentang.\n   - PERHATIAN: GM naik dan KG lightship turun bila dicentang. Centang hanya bila tangki\n     benar-benar sudah dikeringkan (stripping).\n   - Persen di gambar Sequence of shifts sekarang nilai sebenarnya (dulu minimum 3 %).\n\n2. Water moved bisa diketik\n   - Ketik Water moved (t): sounding AFTER kedua tangki terisi otomatis.\n   - Ketik sounding AFTER: Water moved terisi otomatis. Yang terakhir diketik yang dipakai.\n   - Peringatan bila tangki tujuan bukan pasangan tangki asal.\n\n3. Salin / tempel drop-down\n   - Klik sel, geser atau Shift+klik untuk blok, Ctrl+C / Ctrl+V, Ctrl+D ke baris bawah.\n   - Drop-down di luar tabel: Ctrl+C / Ctrl+V atau klik kanan.\n   - Klik pertama memilih sel; klik kedua atau klik panah membuka daftar.\n\n4. Tampilan\n   - Font IBM Plex Sans, tulisan dan kotak isian lebih kecil. Ukuran di tombol Display.\n   - Tabel selang-seling, judul kolom biru, keterangan halaman satu baris.\n   - Panel pengaturan halaman 3, 4, 6, 10, 13 diringkas dan bisa disembunyikan (Hide).\n   - Menu kiri bisa dikecilkan menjadi ikon.\n\n5. Laporan\n   - Baris tabel Word, PDF dan Excel selang-seling biru muda tipis.\n\n6. Perbaikan\n   - Hasil hitungan tidak hilang lagi saat meninggalkan halaman Project (AP / FP otomatis).\n\nRumus tidak berubah; hasil project lama sama selama pilihan no. 1 tidak dicentang.\nPanduan: bab 121 (Gambar 401 - 404).",
+ "notes": "ALIEF_STABPRO 3.0.65 - catatan rilis (22 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nLimiting down-flooding angle menurut displacement dan trim\n\n1. Di program\n   - Halaman 6 Limiting KG, tab baru \"Down-flooding angle\": tabel displacement x trim, tabel\n     rinci per trim (draft, sudut, bukaan yang menentukan) dan grafik.\n   - Trim mengikuti Hydrostatics, sama dengan KN dan Limiting KG. Displacement mengikuti\n     tabel Limiting KG (bawaannya sama dengan KN).\n   - Oleng dihitung sampai 180 derajat; sudut di atas 90 derajat tetap ditampilkan.\n     \"> 180\" = tidak ada bukaan yang mencapai air.\n   - Kolom Down-flooding angle di tabel Limiting KG tidak kosong lagi di atas 90 derajat.\n\n2. Di laporan\n   - Intact Stability Booklet (Word, PDF, Excel): bab baru sesudah Limiting KG berisi daftar\n     bukaan, tabel, grafik dan rincian per trim. Bisa dimatikan di halaman 17.\n\n3. Syarat\n   - Bukaan harus diisi di halaman 5 Regulations dengan jenis \"Downflooding point\". Tanpa\n     itu tabel kosong dan bab laporan tidak dicetak.\n\nHitungan Limiting KG dan kriteria tidak berubah.\nPanduan: bab 122 (Gambar 405, 406).",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.64.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.64.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.64.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.64.exe.004",
-   "ALIEF_STABPRO_Setup_3.0.64.exe.005"
+   "ALIEF_STABPRO_Setup_3.0.65.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.65.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.65.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.65.exe.004",
+   "ALIEF_STABPRO_Setup_3.0.65.exe.005"
   ],
-  "sha256": "e20ba73a5510808cc6cb99c04d55c33cb1d1e1d2fb3c852d0be24ac29fee927d",
-  "size": 90943055
+  "sha256": "9a3f6356f4248bae0f04f368522a9e8b1fa184363359ec4b4d9398d945d5b9ee",
+  "size": 91239865
  }
 }
