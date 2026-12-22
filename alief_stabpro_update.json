@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.63",
+ "version": "3.0.64",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.63 - catatan rilis (21 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nLaporan inclining test: hanya draft saat inclining test; gambar urutan shift lebih jelas\n\n1. Yang diperbaiki\n   - Laporan \"Inclining Test Calculation\" dan laporan \"Draft Mark Calculation\" (draft survey)\n     adalah dua laporan yang berbeda. Sebelumnya bab \"1 Summary of results\" laporan inclining\n     test ikut memuat blok \"Draft survey\" dan \"Draft survey - final weight and centre of\n     gravity\" yang berasal dari tab Draft survey.\n   - Sekarang kedua blok itu tidak tampil lagi di laporan inclining test (Word, PDF, Excel).\n     Gantinya satu blok \"Drafts at the inclining test\": T AP, T FP, T mid, trim dan\n     displacement dari pembacaan draft mark saat inclining test (form Inclining Test).\n   - Bab 2 laporan inclining test diberi judul \"Draft marks and drafts at the inclining test\".\n\n2. Draft mana masuk laporan mana\n   - Inclining Test Calculation : hanya draft yang diisi di form Inclining Test\n                                  (halaman 12 > Inclining test).\n   - Draft Mark Calculation     : hanya survey dari tab Draft survey (halaman 12 > Draft survey).\n                                  Laporan ini tidak berubah.\n\n3. Gambar \"Sequence of shifts\" lebih jelas dibaca\n   - Semua tulisan sekitar 1,5 kali lebih besar dan gambar disimpan lebih tajam.\n   - Potongan kapal digambar melalui tangki yang dipakai pada shift itu, dan hanya tangki\n     tersebut yang diberi nama (tebal, di atas geladak). Sebelumnya nama semua tangki depan\n     dan belakang bertumpuk di satu potongan (mis. \"NO. 3 C.O.T\" di atas \"NO. 2 C.O.T\").\n   - Kotak keterangan sekarang di bawah gambar potongan (tidak menutupi dasar kapal):\n     tangki asal -> tangki tujuan, w dan y, M dan sum M, pembacaan pendulum, tan phi.\n   - Di denah: tangki yang dipakai bergaris tebal, nama dan persen isi dalam satu baris,\n     panah tepat di baris tangki tersebut.\n   - Judul memuat nama beban: \"MOVE 1 - BALLAST TRANSFER W2\", \"W2 (back)\" saat kembali.\n   - Legend hanya memuat simbol yang dipakai.\n\n4. Yang tidak berubah\n   - Hasil hitungan (GM, KG, lightship) sama seperti 3.0.62; hanya isi laporan yang berubah.\n   - Project lama dibuka seperti biasa; cukup generate ulang laporan inclining test.\n\nPanduan: bab 120 (Gambar 399, 400).",
+ "notes": "ALIEF_STABPRO 3.0.64 - catatan rilis (22 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. Inclining test: tangki kosong 0 %\n   - Kotak centang baru \"Sounding 0 = tank empty (0 t, 0 %)\" di tab Shifts & readings.\n     Hanya berlaku untuk inclining test dan disimpan di project. Awalnya tidak dicentang.\n   - PERHATIAN: GM naik dan KG lightship turun bila dicentang. Centang hanya bila tangki\n     benar-benar sudah dikeringkan (stripping).\n   - Persen di gambar Sequence of shifts sekarang nilai sebenarnya (dulu minimum 3 %).\n\n2. Water moved bisa diketik\n   - Ketik Water moved (t): sounding AFTER kedua tangki terisi otomatis.\n   - Ketik sounding AFTER: Water moved terisi otomatis. Yang terakhir diketik yang dipakai.\n   - Peringatan bila tangki tujuan bukan pasangan tangki asal.\n\n3. Salin / tempel drop-down\n   - Klik sel, geser atau Shift+klik untuk blok, Ctrl+C / Ctrl+V, Ctrl+D ke baris bawah.\n   - Drop-down di luar tabel: Ctrl+C / Ctrl+V atau klik kanan.\n   - Klik pertama memilih sel; klik kedua atau klik panah membuka daftar.\n\n4. Tampilan\n   - Font IBM Plex Sans, tulisan dan kotak isian lebih kecil. Ukuran di tombol Display.\n   - Tabel selang-seling, judul kolom biru, keterangan halaman satu baris.\n   - Panel pengaturan halaman 3, 4, 6, 10, 13 diringkas dan bisa disembunyikan (Hide).\n   - Menu kiri bisa dikecilkan menjadi ikon.\n\n5. Laporan\n   - Baris tabel Word, PDF dan Excel selang-seling biru muda tipis.\n\n6. Perbaikan\n   - Hasil hitungan tidak hilang lagi saat meninggalkan halaman Project (AP / FP otomatis).\n\nRumus tidak berubah; hasil project lama sama selama pilihan no. 1 tidak dicentang.\nPanduan: bab 121 (Gambar 401 - 404).",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.63.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.63.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.63.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.63.exe.004",
-   "ALIEF_STABPRO_Setup_3.0.63.exe.005"
+   "ALIEF_STABPRO_Setup_3.0.64.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.64.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.64.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.64.exe.004",
+   "ALIEF_STABPRO_Setup_3.0.64.exe.005"
   ],
-  "sha256": "b0b0cf09d5e55131a5a1255ea50576354dc145dbabb54d751df80f096f8ddc7f",
-  "size": 89989189
+  "sha256": "e20ba73a5510808cc6cb99c04d55c33cb1d1e1d2fb3c852d0be24ac29fee927d",
+  "size": 90943055
  }
 }
