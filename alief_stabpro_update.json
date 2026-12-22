@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.66",
+ "version": "3.0.67",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.66 - catatan rilis (22 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nDamage stability MARPOL Annex I Reg. 28 sesuai aturan\n\n1. Range GZ sisa (Reg. 28.3.3)\n   - Range hanya berakhir pada bukaan yang tidak terlindung (Downflooding point). Bukaan yang\n     bisa ditutup kedap cuaca boleh terendam di dalam range, tetapi tetap harus di atas air\n     pada posisi akhir (Reg. 28.3.1).\n\n2. Letak kerusakan (Reg. 28.1), kapal sampai 150 m\n   - Kerusakan berada di antara dua sekat melintang; kamar mesin dikecualikan.\n   - Sekat yang jaraknya kurang dari panjang kerusakan: dua ruang bocor bersama (Reg. 28.2.4).\n   - Ditambahkan: kerusakan yang lebih kecil (ruang terluar saja) dan kerusakan dasar di luar\n     garis tengah.\n\n3. Fails & remedies dan halaman 13 memberi tahu bila Side extent masih \"Rule damage box\".\n\nCara memakai: halaman 13, tab Deterministic damage cases, centang \"Automatic from the\nstandard\", lalu tekan Calculate damage cases.\n\nStandar lain (PM 44, SOLAS) tidak berubah.\nPanduan: bab 123 (Gambar 407, 408).",
+ "notes": "ALIEF_STABPRO 3.0.67 - catatan rilis (22 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. Mooring Test Procedure dibagi dua: Tug dan Barge\n   - Barge: halaman 14, tab \"Mooring test (barge)\". Hitungan tali tambat, windlass, genset, pompa,\n     alarm; laporan dengan langkah uji dan formulir pencatatan (Word dan Excel).\n   - Dasar: IACS Rec. 10, UR A1, A2, A3, W18; SOLAS II-1 dan II-2; aturan class.\n\n2. Halaman 17, Separate reports\n   - 20 laporan dalam tiga kolom yang rapi, titik hijau = sudah dihitung.\n   - Tombol Preview: halaman laporan tampil di bawah sebelum disimpan (Word, PDF, Excel).\n\n3. Cover baru untuk semua laporan\n   - Model lambung proyek di laut terbuka, desain baru.\n   - Baris REGULATION menyebut aturan laporan itu sendiri (damage: aturan damage yang dipilih).\n\n4. Gambar 3-D tangki lebih halus (Tank Capacity Plan, sounding table, jendela Tank capacity).\n\nPreview memakai Microsoft Word di komputer. Tanpa Word yang tampil adalah versi sederhana.\nPanduan: bab 124 (Gambar 409 - 412).",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.66.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.66.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.66.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.66.exe.004",
-   "ALIEF_STABPRO_Setup_3.0.66.exe.005"
+   "ALIEF_STABPRO_Setup_3.0.67.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.67.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.67.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.67.exe.004",
+   "ALIEF_STABPRO_Setup_3.0.67.exe.005"
   ],
-  "sha256": "6ca8c5f757fe83d9e08fc3ef48fc308ce3372a4d35051785ca5f254e83374ba6",
-  "size": 91790147
+  "sha256": "03022da9089b1cf8e9d86387f2dac842395d7fd7e9b9051678e2273c7d7342b8",
+  "size": 92254882
  }
 }
