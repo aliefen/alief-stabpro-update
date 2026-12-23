@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.68",
+ "version": "3.0.69",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.68 - catatan rilis (23 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. Drop-down di semua tabel: satu klik pada panah membuka daftar dan daftarnya tetap terbuka.\n2. Custom profile langsung muncul di Profile (catalogue) tanpa menghitung dulu. Ukuran terisi dari\n   nama, misalnya L 350x100x12.\n3. Gambar compartment: hijau muda dan kuning muda bergantian, batas garis putus-putus.\n4. Lightweight distribution: letak frame, sekat dan ruangan dibaca dari General Arrangement (DXF),\n   diperiksa di atas gambar, lalu diterapkan. Gambar tanpa angka frame: Calibrate dengan dua klik.\n5. Automatic from the hull model memakai juga sekat di antara tangki besar.\n6. Section modulus: hasil dalam satu baris dan catatan bila ada isian yang perlu diperiksa.\n\nPanduan: bab 125 (Gambar 413 - 415).",
+ "notes": "ALIEF_STABPRO 3.0.69 - catatan rilis (23 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. Lightweight distribution mengikuti tabel frame di halaman 2 (Hull model - Frames), juga bila\n   jaraknya tidak sama, dan dimulai dari frame pertama kapal (misalnya Fr -3).\n2. Grafik distribusi memakai posisi sebenarnya di sepanjang kapal, dalam t/m.\n3. General Arrangement (DXF): skala frame dengan beberapa jarak dibaca sebagai satu skala dan\n   dicocokkan dengan halaman 2. Tabel frame halaman 2 juga dapat diisi dari gambar.\n4. Menu: 12 DAMAGE STABILITY, 13 DRAFT SURVEY AND INCLINING TEST, huruf kapital, font baru.\n\nProyek dengan tabel frame: buka halaman 11, buat lagi Frame types (Automatic atau DXF), lalu hitung\nulang. Proyek dengan jarak frame seragam: hasil tidak berubah.\n\nPanduan: bab 126 (Gambar 416 - 418).",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.68.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.68.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.68.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.68.exe.004",
-   "ALIEF_STABPRO_Setup_3.0.68.exe.005"
+   "ALIEF_STABPRO_Setup_3.0.69.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.69.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.69.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.69.exe.004",
+   "ALIEF_STABPRO_Setup_3.0.69.exe.005"
   ],
-  "sha256": "33f497c9f5652a20c81faf3bad02be8344e143b65e3e8be39691c9ada543e5ed",
-  "size": 92674741
+  "sha256": "a2adb38acbad395fe1045d6e6cfb58fd9b912c635058de108bd129a7e333a56a",
+  "size": 92961728
  }
 }
