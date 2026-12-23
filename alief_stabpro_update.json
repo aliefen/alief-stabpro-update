@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.69",
+ "version": "3.0.70",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.69 - catatan rilis (23 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. Lightweight distribution mengikuti tabel frame di halaman 2 (Hull model - Frames), juga bila\n   jaraknya tidak sama, dan dimulai dari frame pertama kapal (misalnya Fr -3).\n2. Grafik distribusi memakai posisi sebenarnya di sepanjang kapal, dalam t/m.\n3. General Arrangement (DXF): skala frame dengan beberapa jarak dibaca sebagai satu skala dan\n   dicocokkan dengan halaman 2. Tabel frame halaman 2 juga dapat diisi dari gambar.\n4. Menu: 12 DAMAGE STABILITY, 13 DRAFT SURVEY AND INCLINING TEST, huruf kapital, font baru.\n\nProyek dengan tabel frame: buka halaman 11, buat lagi Frame types (Automatic atau DXF), lalu hitung\nulang. Proyek dengan jarak frame seragam: hasil tidak berubah.\n\nPanduan: bab 126 (Gambar 416 - 418).",
+ "notes": "ALIEF_STABPRO 3.0.70 - catatan rilis (23 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. Section modulus langsung dari gambar Midship Section (PDF hasil plot CAD atau DXF): pelat,\n   girder dan pembujur dibaca dari gambar; tebal dan profil dari keterangannya; diperiksa di atas\n   gambar, lalu masuk ke tabel. Hasil scan atau foto tidak bisa dibaca.\n2. Kapal dengan trunk deck / raised deck menerus: W deck dihitung menurut IACS UR S5. Berlaku\n   hanya bila ada PELAT di atas D di tabel section modulus; proyek lain tidak berubah.\n\nPanduan: bab 127 (Gambar 419).",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.69.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.69.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.69.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.69.exe.004",
-   "ALIEF_STABPRO_Setup_3.0.69.exe.005"
+   "ALIEF_STABPRO_Setup_3.0.70.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.70.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.70.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.70.exe.004",
+   "ALIEF_STABPRO_Setup_3.0.70.exe.005"
   ],
-  "sha256": "a2adb38acbad395fe1045d6e6cfb58fd9b912c635058de108bd129a7e333a56a",
-  "size": 92961728
+  "sha256": "63714e1d6c9fe1d582aea54ae40b53004fde210994df35cf90fdd9a0cd2488b2",
+  "size": 93115844
  }
 }
