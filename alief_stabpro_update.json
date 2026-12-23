@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.67",
+ "version": "3.0.68",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.67 - catatan rilis (22 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. Mooring Test Procedure dibagi dua: Tug dan Barge\n   - Barge: halaman 14, tab \"Mooring test (barge)\". Hitungan tali tambat, windlass, genset, pompa,\n     alarm; laporan dengan langkah uji dan formulir pencatatan (Word dan Excel).\n   - Dasar: IACS Rec. 10, UR A1, A2, A3, W18; SOLAS II-1 dan II-2; aturan class.\n\n2. Halaman 17, Separate reports\n   - 20 laporan dalam tiga kolom yang rapi, titik hijau = sudah dihitung.\n   - Tombol Preview: halaman laporan tampil di bawah sebelum disimpan (Word, PDF, Excel).\n\n3. Cover baru untuk semua laporan\n   - Model lambung proyek di laut terbuka, desain baru.\n   - Baris REGULATION menyebut aturan laporan itu sendiri (damage: aturan damage yang dipilih).\n\n4. Gambar 3-D tangki lebih halus (Tank Capacity Plan, sounding table, jendela Tank capacity).\n\nPreview memakai Microsoft Word di komputer. Tanpa Word yang tampil adalah versi sederhana.\nPanduan: bab 124 (Gambar 409 - 412).",
+ "notes": "ALIEF_STABPRO 3.0.68 - catatan rilis (23 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. Drop-down di semua tabel: satu klik pada panah membuka daftar dan daftarnya tetap terbuka.\n2. Custom profile langsung muncul di Profile (catalogue) tanpa menghitung dulu. Ukuran terisi dari\n   nama, misalnya L 350x100x12.\n3. Gambar compartment: hijau muda dan kuning muda bergantian, batas garis putus-putus.\n4. Lightweight distribution: letak frame, sekat dan ruangan dibaca dari General Arrangement (DXF),\n   diperiksa di atas gambar, lalu diterapkan. Gambar tanpa angka frame: Calibrate dengan dua klik.\n5. Automatic from the hull model memakai juga sekat di antara tangki besar.\n6. Section modulus: hasil dalam satu baris dan catatan bila ada isian yang perlu diperiksa.\n\nPanduan: bab 125 (Gambar 413 - 415).",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.67.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.67.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.67.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.67.exe.004",
-   "ALIEF_STABPRO_Setup_3.0.67.exe.005"
+   "ALIEF_STABPRO_Setup_3.0.68.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.68.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.68.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.68.exe.004",
+   "ALIEF_STABPRO_Setup_3.0.68.exe.005"
   ],
-  "sha256": "03022da9089b1cf8e9d86387f2dac842395d7fd7e9b9051678e2273c7d7342b8",
-  "size": 92254882
+  "sha256": "33f497c9f5652a20c81faf3bad02be8344e143b65e3e8be39691c9ada543e5ed",
+  "size": 92674741
  }
 }
