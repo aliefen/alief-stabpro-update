@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.70",
+ "version": "3.0.71",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.70 - catatan rilis (23 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. Section modulus langsung dari gambar Midship Section (PDF hasil plot CAD atau DXF): pelat,\n   girder dan pembujur dibaca dari gambar; tebal dan profil dari keterangannya; diperiksa di atas\n   gambar, lalu masuk ke tabel. Hasil scan atau foto tidak bisa dibaca.\n2. Kapal dengan trunk deck / raised deck menerus: W deck dihitung menurut IACS UR S5. Berlaku\n   hanya bila ada PELAT di atas D di tabel section modulus; proyek lain tidak berubah.\n\nPanduan: bab 127 (Gambar 419).",
+ "notes": "ALIEF_STABPRO 3.0.71 - catatan rilis (24 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. Range dan area kurva GZ sisa hanya dipotong oleh bukaan yang tidak bisa ditutup kedap cuaca\n   (SOLAS II-1 Reg. 7-2.1, IACS UI SC280). Pipa udara dengan penutup otomatis (Potential\n   downflooding point) boleh terendam di dalam range, tetapi tidak pada keseimbangan akhir.\n2. Margin line diukur dari geladak sekat. Untuk kapal dengan ruang Ro-Ro itu car deck, bukan tepi\n   geladak teratas model. Kasus Pasal 6 & 7 yang dulu PASS bisa menjadi FAIL: HITUNG ULANG proyek\n   kapal Ro-Ro yang lama.\n3. Kompartemen yang dasarnya tertutup tangki setinggi B/20 dikenali sebagai berdouble bottom.\n4. Pilihan baru: Side extent \"One space at a time\" (PM 44 Pasal 28 ayat 2 huruf e) dan \"Port side\n   as well\".\n5. Fails & remedies memeriksa input: celah di bawah Car Deck, kapal tidak simetris, bukaan di sisi\n   yang salah.\n6. Import Maxsurf: batas belakang dan depan ruang yang miring dulu tertukar. Diperbaiki; proyek\n   lama dikoreksi otomatis waktu dibuka.\n\nPanduan: bab 128 (Gambar 420).",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.70.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.70.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.70.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.70.exe.004",
-   "ALIEF_STABPRO_Setup_3.0.70.exe.005"
+   "ALIEF_STABPRO_Setup_3.0.71.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.71.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.71.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.71.exe.004",
+   "ALIEF_STABPRO_Setup_3.0.71.exe.005"
   ],
-  "sha256": "63714e1d6c9fe1d582aea54ae40b53004fde210994df35cf90fdd9a0cd2488b2",
-  "size": 93115844
+  "sha256": "c6a55fff684323afe6731dc0a46e6fceb50d9c8e7c3850ba82708f2dd76c3f50",
+  "size": 93151035
  }
 }
