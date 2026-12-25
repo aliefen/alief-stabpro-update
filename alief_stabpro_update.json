@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.74",
+ "version": "3.0.75",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.74 - catatan rilis (25 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. PERBAIKAN: resume kondisi di laporan Word menulis \"1 LOADING CONDITION(S) DO NOT SATISFY\"\n   padahal semua PASS (salah hitung di 3.0.73 karena Lightship tidak dihitung). Hasil hitungan\n   tidak terpengaruh.\n2. Halaman Tank calibration: grafik langsung di bawah tabel, gambar tangki di samping setinggi\n   keduanya.\n3. Kotak Checked by / Approved by / Date di bawah form kosong dihapus.\n4. Tanda Plimsoll: laporan menuliskan asal summer draft (tab Plimsoll, atau halaman 1).\n\nPanduan: bab 131.",
+ "notes": "ALIEF_STABPRO 3.0.75 - catatan rilis (25 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nBEBERAPA HITUNGAN DAMAGE TERSIMPAN SEKALIGUS (halaman 11, Deterministic damage cases)\n\n1. Baris baru \"Calculation\" di atas pita standar. Satu proyek sekarang menyimpan beberapa\n   hitungan damage, misalnya:\n     - Damage Stability  - PM 44-2021 Pasal 28.2 (side + bottom damage)\n     - Bottom Damage Stability - PM 44-2021 Pasal 6 & 7\n   Tiap hitungan punya standar, kriteria, opsi, kasus manual, Damage case list dan HASIL\n   sendiri.\n2. \"New calculation...\" menambah hitungan tanpa menimpa yang sudah ada.\n3. Memilih hitungan lain di daftar langsung menampilkan input, daftar kasus dan hasilnya.\n   Tidak ada hitung ulang. Semua tersimpan bersama proyek (.aeustab + .aeresults).\n4. Laporan \"Damage Stability (deterministic)\" dan \"Bottom Damage Stability\" masing-masing\n   dicetak dari hitungannya sendiri, kapan saja, tanpa hitung ulang.\n5. Revisi atas komentar kelas: pilih hitungannya, ubah daftar kasus, hitung. Hitungan lain\n   dan hasilnya tetap.\n6. Calculate All menghitung semua hitungan yang Enabled. Fails & remedies memuat FAIL dari\n   semua hitungan, dengan nama hitungannya.\n7. Proyek lama terbuka seperti biasa (satu hitungan).\n\nPENTING: jangan mengganti \"Standard\" untuk membuat hitungan kedua - itu mengubah hitungan\nyang sedang ditampilkan. Pakai \"New calculation...\".\n\nPanduan: bab 132.",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.74.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.74.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.74.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.74.exe.004",
-   "ALIEF_STABPRO_Setup_3.0.74.exe.005"
+   "ALIEF_STABPRO_Setup_3.0.75.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.75.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.75.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.75.exe.004",
+   "ALIEF_STABPRO_Setup_3.0.75.exe.005"
   ],
-  "sha256": "e50146a139638e04be3f95c0783398f95d94ca8fe314ae925471274b075dfd90",
-  "size": 93664677
+  "sha256": "f3bd7ae002ab51357afe9b9e8e546d375e1d0a51810c2886e23ac9a2398e7481",
+  "size": 93871337
  }
 }
