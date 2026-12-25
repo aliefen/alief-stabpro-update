@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.72",
+ "version": "3.0.73",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.72 - catatan rilis (24 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. Halaman 1 Project: perusahaan yang pernah dipakai tersimpan di program (nama, discipline,\n   address, logo) dan bisa dipilih lagi di proyek mana pun dari daftar Company.\n2. Tombol Save to list (simpan perubahan) dan Remove from list (hapus dari daftar).\n3. Peringatan bila alamat masih alamat perusahaan lain, atau logo belum dipilih.\n4. Hitungan tidak berubah dari 3.0.71.\n\nPanduan: bab 129 (Gambar 421).",
+ "notes": "ALIEF_STABPRO 3.0.73 - catatan rilis (25 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. Windage dari General Arrangement (DXF / PDF), halaman 5: model lambung digambar di atas\n   tampak samping, yang di luar model menjadi windage (luas dan titik berat). Model dan gambar\n   dibandingkan. Isian manual tetap bisa.\n2. Opening dari gambar GA / Air Vent - Air Pipe (DXF / PDF), halaman 5: air vent, ventilator,\n   exhaust = Downflooding point; air pipe, watertight / weathertight door, hatch = Potential\n   downflooding point. z = tinggi geladak + tinggi minimum Load Line: PERIKSA dengan tinggi\n   yang terpasang. Bisa ditambah dengan klik di gambar atau diisi manual.\n3. Urutan menu: Specified conditions menjadi nomor 15; halaman 10 - 15 yang lama naik satu nomor.\n4. Kartu perusahaan (logo, bidang usaha, alamat) di bawah menu.\n5. Trim negatif (ke depan) bertanda merah di tab Equilibrium dan ringkasan kondisi.\n6. Lightship yang FAIL tidak dihitung di resume total (status NOT COUNTED).\n7. Damage stability deterministik lebih cepat (PORTLINK V: 111 -> 75 detik pada satu proses);\n   angka hasil hitungan tidak berubah.\n\nContoh: examples/Tug_27m_GA_example.dxf dengan Tug_27m.aeustab.   Panduan: bab 130.",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.72.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.72.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.72.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.72.exe.004",
-   "ALIEF_STABPRO_Setup_3.0.72.exe.005"
+   "ALIEF_STABPRO_Setup_3.0.73.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.73.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.73.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.73.exe.004",
+   "ALIEF_STABPRO_Setup_3.0.73.exe.005"
   ],
-  "sha256": "93a3028fb122e2aab9dc1d70fd11450df774c56a8abe2c5e4a5ceb481336717b",
-  "size": 93187669
+  "sha256": "483ad6e6650fc7859f22e574e4b6c1cdafd9dc61c1af248b109b758d63492e6d",
+  "size": 93610411
  }
 }
