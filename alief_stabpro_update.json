@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.75",
+ "version": "3.0.76",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.75 - catatan rilis (25 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nBEBERAPA HITUNGAN DAMAGE TERSIMPAN SEKALIGUS (halaman 11, Deterministic damage cases)\n\n1. Baris baru \"Calculation\" di atas pita standar. Satu proyek sekarang menyimpan beberapa\n   hitungan damage, misalnya:\n     - Damage Stability  - PM 44-2021 Pasal 28.2 (side + bottom damage)\n     - Bottom Damage Stability - PM 44-2021 Pasal 6 & 7\n   Tiap hitungan punya standar, kriteria, opsi, kasus manual, Damage case list dan HASIL\n   sendiri.\n2. \"New calculation...\" menambah hitungan tanpa menimpa yang sudah ada.\n3. Memilih hitungan lain di daftar langsung menampilkan input, daftar kasus dan hasilnya.\n   Tidak ada hitung ulang. Semua tersimpan bersama proyek (.aeustab + .aeresults).\n4. Laporan \"Damage Stability (deterministic)\" dan \"Bottom Damage Stability\" masing-masing\n   dicetak dari hitungannya sendiri, kapan saja, tanpa hitung ulang.\n5. Revisi atas komentar kelas: pilih hitungannya, ubah daftar kasus, hitung. Hitungan lain\n   dan hasilnya tetap.\n6. Calculate All menghitung semua hitungan yang Enabled. Fails & remedies memuat FAIL dari\n   semua hitungan, dengan nama hitungannya.\n7. Proyek lama terbuka seperti biasa (satu hitungan).\n\nPENTING: jangan mengganti \"Standard\" untuk membuat hitungan kedua - itu mengubah hitungan\nyang sedang ditampilkan. Pakai \"New calculation...\".\n\nPanduan: bab 132.",
+ "notes": "ALIEF_STABPRO 3.0.76 - catatan rilis (26 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nINCLINING TEST (halaman 12) LEBIH MUDAH DIISI\n\nA. Pemberat padat (Solid weights)\n1. Tab \"Shifts & readings\" tidak lagi menampilkan kolom tangki dan sounding.\n2. Diisi seperti form galangan: pada tabel Pendulum readings, kolom \"Weights at PORT\"\n   (atau STARBOARD) diketik pemberat yang ada di sisi itu sesudah tiap shift:\n   4 2  /  4  /  0  /  1  /  1 3  / ...  Cukup satu sisi. Tabel shift terisi sendiri.\n3. Tombol \"Standard sequence\" mengisi urutan umum: W2, W4, W1, W3, W2, W4, W1, W3.\n4. Dua pemberat pindah dalam satu langkah: W2+W4.\n5. Pesan kesalahan yang jelas bila nama shift bukan nama pemberat (mis. \"SHIFTED 1\").\n\nB. Ballast - tab \"Tanks at the start\"\n6. \"Sounding at the START\" ATAU \"Water t\" bisa diketik; yang lain dihitung dari tabel\n   kalibrasi (abu-abu miring). Yang diketik terakhir yang dipakai. Laporan mencatat bila\n   sounding adalah hasil hitungan dari berat.\n\nC. Ballast - otomatis\n7. Tangki inclining tanpa sounding dan tanpa berat = kosong pada awal tes.\n8. Shift tanpa sounding AFTER dan tanpa Water moved = seluruh air tangki asal pindah;\n   sounding BEFORE / AFTER dan berat air kedua tangki terisi otomatis. Dicatat di laporan.\n   Nilai hasil ukur yang diketik selalu menggantikan nilai otomatis.\n\nPanduan: bab 133.",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.75.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.75.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.75.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.75.exe.004",
-   "ALIEF_STABPRO_Setup_3.0.75.exe.005"
+   "ALIEF_STABPRO_Setup_3.0.76.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.76.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.76.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.76.exe.004",
+   "ALIEF_STABPRO_Setup_3.0.76.exe.005"
   ],
-  "sha256": "f3bd7ae002ab51357afe9b9e8e546d375e1d0a51810c2886e23ac9a2398e7481",
-  "size": 93871337
+  "sha256": "3a98f2f2ce3df5932dfe682019ec2b7e92ac282931e382db585be2c83a3c15ec",
+  "size": 93998374
  }
 }
