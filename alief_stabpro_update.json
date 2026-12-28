@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.77",
+ "version": "3.0.78",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.77 - catatan rilis (26 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nINCLINING TEST DENGAN BALLAST (halaman 12, tab Shifts & readings)\n\n1. Cukup ketik nama pemberat air (W2, W4, W1, W3 ...) di kolom \"Weight moved\".\n   Program mengisi sendiri:\n     - Kind = Ballast\n     - From tank  = tangki tempat pemberat itu berada pada langkah tersebut\n     - To tank    = tangki di sisi seberang (shift berikutnya dari pemberat yang sama:\n                    kembali ke tangki asalnya)\n     - sounding BEFORE / AFTER kedua tangki dan berat air yang pindah\n   Data diambil dari tab \"Tanks at the start\" dan dari shift sebelumnya.\n2. Isi manual tetap bisa: tangki yang dipilih sendiri tidak diganti; sounding AFTER atau\n   \"Water moved\" yang diketik menggantikan nilai otomatis.\n3. Bila berat yang diketik lebih besar dari isi tangki asal, panel Check memperingatkan.\n\nTermasuk semua isi 3.0.76 (pemberat padat seperti form galangan; sounding atau berat air\npada awal tes; tangki penerima otomatis).\n\nPanduan: bab 134 (dan 133).",
+ "notes": "ALIEF_STABPRO 3.0.78 - catatan rilis (28 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nJawaban atas LIST_STAB_PRO_R2:\n\n1. Specific gravity air ballast (syarat no. 3) sekarang mengikuti specific gravity yang\n   diukur saat inclining test (water density di tab \"Reading at marks\" halaman 12), bukan\n   nilai proyek. Centang \"= water density of the test\" di tab \"Weights & pendulums\".\n   Lepas centang hanya bila air di tangki inclining memang berbeda (mis. air tawar).\n   PENTING: proyek lama yang SG ballast-nya masih 1.025 bawaan akan mengikuti nilai tes;\n   tekan \"Calculate inclining test\" sekali supaya hasil diperbarui.\n\n2. Tab \"Shifts & readings\": tabel Pendulum readings berada di bawah setinggi barisnya,\n   tabel Shifts in sequence mendapat ruang sisanya (seperti gambar terlampir di daftar).\n\n3. \"Weight deducted\", \"Weight to be added\" dan \"Weight relocated\": baris TOTAL berhuruf\n   tebal (jumlah item, berat total, LCG / TCG / VCG gabungan).\n\n4. Langkah kembali (5 - 8):\n   - Water moved yang diketik lebih besar dari isi tangki asal = seluruh isi tangki itu\n     yang pindah (loss = gain), dicatat di panel Check dan di laporan.\n   - Gambar tiap transfer menulis air sebelum -> sesudah kedua tangki, sehingga sisa air\n     terlihat; bila sounding terbaca 0 tetapi masih ada air (di bawah pipa sounding karena\n     trim), jumlah tonnya ditulis.\n\n5. Tampilan semua laporan: warna lebih cerah (biru terang + hijau logo), huruf judul\n   Segoe UI Semibold dan isi Segoe UI. Skema huruf lain tetap bisa dipilih di halaman 17.\n\nPanduan: bab 135.",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.77.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.77.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.77.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.77.exe.004",
-   "ALIEF_STABPRO_Setup_3.0.77.exe.005"
+   "ALIEF_STABPRO_Setup_3.0.78.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.78.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.78.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.78.exe.004",
+   "ALIEF_STABPRO_Setup_3.0.78.exe.005"
   ],
-  "sha256": "9b2bc0f9ba4880879a38e13963ae89e7852b88e96a4ee50c5e699c67ee8fc4c3",
-  "size": 93991318
+  "sha256": "f5740c8e89a3f29f529c7061b7e23b38f8f232e9d4073a8598036b0ff15e573f",
+  "size": 94009979
  }
 }
