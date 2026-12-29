@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.78",
+ "version": "3.0.79",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.78 - catatan rilis (28 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\nJawaban atas LIST_STAB_PRO_R2:\n\n1. Specific gravity air ballast (syarat no. 3) sekarang mengikuti specific gravity yang\n   diukur saat inclining test (water density di tab \"Reading at marks\" halaman 12), bukan\n   nilai proyek. Centang \"= water density of the test\" di tab \"Weights & pendulums\".\n   Lepas centang hanya bila air di tangki inclining memang berbeda (mis. air tawar).\n   PENTING: proyek lama yang SG ballast-nya masih 1.025 bawaan akan mengikuti nilai tes;\n   tekan \"Calculate inclining test\" sekali supaya hasil diperbarui.\n\n2. Tab \"Shifts & readings\": tabel Pendulum readings berada di bawah setinggi barisnya,\n   tabel Shifts in sequence mendapat ruang sisanya (seperti gambar terlampir di daftar).\n\n3. \"Weight deducted\", \"Weight to be added\" dan \"Weight relocated\": baris TOTAL berhuruf\n   tebal (jumlah item, berat total, LCG / TCG / VCG gabungan).\n\n4. Langkah kembali (5 - 8):\n   - Water moved yang diketik lebih besar dari isi tangki asal = seluruh isi tangki itu\n     yang pindah (loss = gain), dicatat di panel Check dan di laporan.\n   - Gambar tiap transfer menulis air sebelum -> sesudah kedua tangki, sehingga sisa air\n     terlihat; bila sounding terbaca 0 tetapi masih ada air (di bawah pipa sounding karena\n     trim), jumlah tonnya ditulis.\n\n5. Tampilan semua laporan: warna lebih cerah (biru terang + hijau logo), huruf judul\n   Segoe UI Semibold dan isi Segoe UI. Skema huruf lain tetap bisa dipilih di halaman 17.\n\nPanduan: bab 135.",
+ "notes": "ALIEF_STABPRO 3.0.79 - catatan rilis (29 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. Loading Manual Report (halaman 17, tab \"Separate reports\"): isi Intact Stability Booklet\n   ditambah grafik dan tabel longitudinal strength langsung di belakang tiap kondisi muat,\n   serta bab nilai yang diizinkan. Hitung dulu kondisi muat (hal. 8) dan longitudinal\n   strength (hal. 10).\n\n2. Windage Area: tabel per draft di Intact Stability Booklet dan Loading Manual Report.\n   Draft diatur di halaman 5, tab \"Windage\": from / to / step / + drafts.\n\n3. Margin Line: gambar dan tabel di laporan Damage Stability, Bottom Damage Stability dan\n   Probabilistic Damage (No, frame, x, setengah lebar, bulkhead deck, margin line).\n\n4. Tampilan semua laporan Word dan Excel: tiap bab / lembar punya warna sendiri, angka\n   utama di kotak berwarna.\n\nPerbaikan:\n- Tabel longitudinal strength per frame: kolom Weight dan Net load dulu terbaca terlalu\n  besar tepat di batas frame. Shear force dan bending moment TIDAK berubah.\n- Baris RESULT di \"Summary of results\" (Word) ikut menilai stabilitas bila laporan juga\n  memuat longitudinal strength.\n\nPanduan: bab 136.",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.78.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.78.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.78.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.78.exe.004",
-   "ALIEF_STABPRO_Setup_3.0.78.exe.005"
+   "ALIEF_STABPRO_Setup_3.0.79.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.79.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.79.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.79.exe.004",
+   "ALIEF_STABPRO_Setup_3.0.79.exe.005"
   ],
-  "sha256": "f5740c8e89a3f29f529c7061b7e23b38f8f232e9d4073a8598036b0ff15e573f",
-  "size": 94009979
+  "sha256": "33123de3f17eab18c4da40bda5616bfd131be3d80a3788e4395ee1f07b4886b6",
+  "size": 94657728
  }
 }
