@@ -1,17 +1,23 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.80",
+ "version": "3.0.81",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.80 - catatan rilis (29 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. Undo / Redo 20 langkah untuk semua isian di semua halaman: tombol di toolbar,\n   Ctrl+Z / Ctrl+Y. Panah di samping tombol menampilkan daftar langkah; klik untuk kembali\n   langsung ke titik itu. Di jendela dialog juga berlaku untuk isian dialog tersebut.\n\n2. Tabel: Enter menyimpan isian dan pindah ke sel di bawahnya, Shift+Enter ke atas.\n   Drop-down di tabel dibuka dengan F2, F4, Spasi atau klik.\n\n3. Update otomatis cepat (seperti ALIEF LASHING PRO): pemeriksaan saat program dibuka dan\n   setiap 30 menit, tombol Update menyala dan panel hijau muncul bila ada versi baru, yang\n   diunduh hanya file yang berubah, pemasangan beberapa detik dan proyek terbuka lagi.\n   Berlaku mulai pembaruan BERIKUTNYA. Pembaruan ke 3.0.80 ini masih memakai installer\n   lengkap (sekitar 95 MB).\n\nPanduan: bab 137.",
+ "notes": "ALIEF_STABPRO 3.0.81 - catatan rilis (29 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. PERBAIKAN PENTING: di versi 3.0.80 program dapat berhenti merespons lalu tertutup setelah\n   sebuah dialog ditutup, misalnya \"Copy items from another condition\" di halaman 8.\n   Penyebabnya pencatat Undo untuk dialog. Sudah diperbaiki; Undo / Redo tetap ada.\n\n2. Bila program tertutup karena gangguan, tempat kejadiannya dicatat di\n   %LOCALAPPDATA%\\ALIEF_STABPRO\\crash.log (tanpa data proyek).\n\nDari versi 3.0.80 update ini hanya mengunduh paket kecil.\nPanduan: bab 138.",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.80.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.80.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.80.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.80.exe.004",
-   "ALIEF_STABPRO_Setup_3.0.80.exe.005"
+   "ALIEF_STABPRO_Setup_3.0.81.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.81.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.81.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.81.exe.004",
+   "ALIEF_STABPRO_Setup_3.0.81.exe.005"
   ],
-  "sha256": "7afa1b35e9f4e68728e5ed7ad71e8b623e0ab1855ce2c775a62a42bf63a19492",
-  "size": 94742050
+  "sha256": "2495b4cdad3f19dae58c93027842b95eb88af8f480809fe3339a9dea7807b811",
+  "size": 94751761
+ },
+ "patch": {
+  "file": "ALIEF_STABPRO_Update_3.0.81.zip",
+  "sha256": "a45d7248a0402cf932042e52711d37f1b640aa5cff4a702ddbfdbf7a822fe90f",
+  "size": 385876,
+  "base": "3.0.80"
  }
 }
