@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_STABPRO",
- "version": "3.0.79",
+ "version": "3.0.80",
  "date": "2026-10-24",
- "notes": "ALIEF_STABPRO 3.0.79 - catatan rilis (29 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. Loading Manual Report (halaman 17, tab \"Separate reports\"): isi Intact Stability Booklet\n   ditambah grafik dan tabel longitudinal strength langsung di belakang tiap kondisi muat,\n   serta bab nilai yang diizinkan. Hitung dulu kondisi muat (hal. 8) dan longitudinal\n   strength (hal. 10).\n\n2. Windage Area: tabel per draft di Intact Stability Booklet dan Loading Manual Report.\n   Draft diatur di halaman 5, tab \"Windage\": from / to / step / + drafts.\n\n3. Margin Line: gambar dan tabel di laporan Damage Stability, Bottom Damage Stability dan\n   Probabilistic Damage (No, frame, x, setengah lebar, bulkhead deck, margin line).\n\n4. Tampilan semua laporan Word dan Excel: tiap bab / lembar punya warna sendiri, angka\n   utama di kotak berwarna.\n\nPerbaikan:\n- Tabel longitudinal strength per frame: kolom Weight dan Net load dulu terbaca terlalu\n  besar tepat di batas frame. Shear force dan bending moment TIDAK berubah.\n- Baris RESULT di \"Summary of results\" (Word) ikut menilai stabilitas bila laporan juga\n  memuat longitudinal strength.\n\nPanduan: bab 136.",
+ "notes": "ALIEF_STABPRO 3.0.80 - catatan rilis (29 Desember 2026)\nPT. Alief Energy Utama - Batam\n\nLisensi yang sudah ada TETAP BERLAKU - tidak perlu memasukkan lisensi lagi setelah update.\n\n1. Undo / Redo 20 langkah untuk semua isian di semua halaman: tombol di toolbar,\n   Ctrl+Z / Ctrl+Y. Panah di samping tombol menampilkan daftar langkah; klik untuk kembali\n   langsung ke titik itu. Di jendela dialog juga berlaku untuk isian dialog tersebut.\n\n2. Tabel: Enter menyimpan isian dan pindah ke sel di bawahnya, Shift+Enter ke atas.\n   Drop-down di tabel dibuka dengan F2, F4, Spasi atau klik.\n\n3. Update otomatis cepat (seperti ALIEF LASHING PRO): pemeriksaan saat program dibuka dan\n   setiap 30 menit, tombol Update menyala dan panel hijau muncul bila ada versi baru, yang\n   diunduh hanya file yang berubah, pemasangan beberapa detik dan proyek terbuka lagi.\n   Berlaku mulai pembaruan BERIKUTNYA. Pembaruan ke 3.0.80 ini masih memakai installer\n   lengkap (sekitar 95 MB).\n\nPanduan: bab 137.",
  "installer": {
   "parts": [
-   "ALIEF_STABPRO_Setup_3.0.79.exe.001",
-   "ALIEF_STABPRO_Setup_3.0.79.exe.002",
-   "ALIEF_STABPRO_Setup_3.0.79.exe.003",
-   "ALIEF_STABPRO_Setup_3.0.79.exe.004",
-   "ALIEF_STABPRO_Setup_3.0.79.exe.005"
+   "ALIEF_STABPRO_Setup_3.0.80.exe.001",
+   "ALIEF_STABPRO_Setup_3.0.80.exe.002",
+   "ALIEF_STABPRO_Setup_3.0.80.exe.003",
+   "ALIEF_STABPRO_Setup_3.0.80.exe.004",
+   "ALIEF_STABPRO_Setup_3.0.80.exe.005"
   ],
-  "sha256": "33123de3f17eab18c4da40bda5616bfd131be3d80a3788e4395ee1f07b4886b6",
-  "size": 94657728
+  "sha256": "7afa1b35e9f4e68728e5ed7ad71e8b623e0ab1855ce2c775a62a42bf63a19492",
+  "size": 94742050
  }
 }
